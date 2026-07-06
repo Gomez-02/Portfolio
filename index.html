@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gomathi D – Software & Data Engineer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ══ NAV ══ -->
+<nav>
+  <div class="nav-logo">GD</div>
+  <div class="nav-email">gomathi0349@gmail.com</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Work</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ══ HERO ══ -->
+<section class="hero" id="home">
+  <canvas id="hero-canvas"></canvas>
+
+  <!-- LEFT: NAME -->
+  <div class="hero-left">
+    <div class="hero-hello">Hello! I'm</div>
+    <div class="hero-name">Gomathi<br>D</div>
+  </div>
+
+  <!-- RIGHT: ROLE -->
+  <div class="hero-right">
+    <div class="hero-an">A</div>
+    <div class="hero-role"><span id="role-top">DATA</span> Engineer</div>
+    <div class="hero-role-line2" id="role-bottom">SOFTWARE DEV</div>
+  </div>
+
+  <!-- SOCIAL ICONS -->
+  <div class="social-bar">
+    <a href="https://www.linkedin.com/in/gomathi02" target="_blank" title="LinkedIn">
+      <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+    </a>
+    <a href="https://leetcode.com/u/GomathiDhanushkodi/" target="_blank" title="LeetCode">
+      <svg viewBox="0 0 24 24"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.729-1.045-2.282-1.168z"/></svg>
+    </a>
+    <a href="mailto:gomathi0349@gmail.com" title="Email">
+      <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+    </a>
+    <a href="https://github.com/" target="_blank" title="GitHub">
+      <svg viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+    </a>
+  </div>
+
+  <a href="assets/Gomathi_D_Resume.pdf" download="Gomathi_D_Resume.pdf" class="resume-btn">Resume</a>
+</section>
+
+<!-- ══ ABOUT ══ -->
+<section id="about" class="about-bg">
+  <div class="section-inner">
+    <div class="sec-label">01 — About Me</div>
+    <h2 class="sec-title reveal">Who I Am</h2>
+    <div class="about-grid">
+      <div>
+        <img src="assets/photo.jpg" alt="Gomathi D" class="about-photo reveal" />
+      </div>
+      <div class="reveal">
+        <p>I'm a <strong style="color:#fff">Software Developer</strong> with 1+ year of professional experience at L&T, Visakhapatnam, building RESTful APIs and enterprise web applications using ASP.NET and C#.</p>
+        <p>I've been deeply exploring <strong style="color:#fff">Azure Data Engineering</strong> — building end-to-end pipelines with Azure Databricks, PySpark, Delta Lake, and Azure Data Factory, following Medallion Architecture (Bronze → Silver → Gold) principles.</p>
+        <p>Passionate about building reliable, scalable systems — from optimised SQL queries to data pipelines that power interactive Power BI dashboards.</p>
+
+        <!-- ANIMATED STAT COUNTERS -->
+        <div class="stat-counters">
+          <div class="stat-box">
+            <div class="stat-num" data-target="1" data-suffix="+">0+</div>
+            <div class="stat-lbl">Year Experience</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num" data-target="6" data-suffix="+">0+</div>
+            <div class="stat-lbl">Projects Built</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num" data-target="89" data-suffix="" data-decimal="true">0</div>
+            <div class="stat-lbl">CGPA / 10</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num" data-target="5" data-suffix="+">0+</div>
+            <div class="stat-lbl">Certifications</div>
+          </div>
+        </div>
+
+        <div class="info-chips">
+          <div class="chip">📍 <span>Sivakasi, Tamil Nadu</span></div>
+          <div class="chip">💼 <span>L&T, Visakhapatnam</span></div>
+          <div class="chip">🎓 <span>B.E CSE — 8.9 CGPA</span></div>
+          <div class="chip">✅ <span>Open to work</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SKILLS ══ -->
+<section id="skills">
+  <div class="section-inner">
+    <div class="sec-label">02 — Tech Stack</div>
+    <h2 class="sec-title reveal">Skills & Technologies</h2>
+    <p class="sec-sub reveal">Full-stack developer with a growing specialisation in Azure cloud and data engineering.</p>
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <div class="skill-icon">☁️</div>
+        <div class="skill-title">Cloud & Data Engineering</div>
+        <div class="tags">
+          <span class="tag t-blue">Azure Databricks</span><span class="tag t-blue">PySpark</span>
+          <span class="tag t-blue">Delta Lake</span><span class="tag t-blue">Azure Blob Storage</span>
+          <span class="tag t-blue">Azure SQL</span><span class="tag t-blue">Azure Data Factory</span>
+          <span class="tag t-blue">ETL Pipelines</span><span class="tag t-blue">Power BI</span>
+          <span class="tag t-blue">Medallion Architecture</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon">🖥️</div>
+        <div class="skill-title">Backend Development</div>
+        <div class="tags">
+          <span class="tag t-purple">ASP.NET</span><span class="tag t-purple">C#</span>
+          <span class="tag t-purple">REST APIs</span><span class="tag t-purple">Web API</span>
+          <span class="tag t-purple">Node.js</span><span class="tag t-purple">OOP</span>
+          <span class="tag t-purple">Python</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon">🗄️</div>
+        <div class="skill-title">Databases</div>
+        <div class="tags">
+          <span class="tag t-green">SQL Server</span><span class="tag t-green">MySQL</span>
+          <span class="tag t-green">MongoDB</span><span class="tag t-green">Stored Procedures</span>
+          <span class="tag t-green">Query Optimisation</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon">🌐</div>
+        <div class="skill-title">Frontend</div>
+        <div class="tags">
+          <span class="tag t-yellow">HTML5</span><span class="tag t-yellow">CSS3</span>
+          <span class="tag t-yellow">JavaScript</span><span class="tag t-yellow">Bootstrap</span>
+          <span class="tag t-yellow">React</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon">🛠️</div>
+        <div class="skill-title">Tools & Practices</div>
+        <div class="tags">
+          <span class="tag t-red">Git & GitHub</span><span class="tag t-red">Docker</span>
+          <span class="tag t-red">CI/CD</span><span class="tag t-red">Agile</span>
+          <span class="tag t-red">Unit Testing</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-icon">💻</div>
+        <div class="skill-title">Programming Languages</div>
+        <div class="tags">
+          <span class="tag t-blue">C#</span><span class="tag t-blue">Python</span>
+          <span class="tag t-blue">JavaScript</span><span class="tag t-blue">Java (Basics)</span>
+          <span class="tag t-blue">Node.js</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PROJECTS ══ -->
+<section id="projects" class="about-bg">
+  <div class="section-inner">
+    <div class="sec-label">03 — Work</div>
+    <h2 class="sec-title reveal">Projects</h2>
+    <div class="projects-grid">
+
+      <div class="proj-card reveal">
+        <div class="proj-top-bar"></div>
+        <div class="proj-body">
+          <span class="proj-badge pb-new">⭐ Latest — Azure Data Engineering</span>
+          <div class="proj-title">Retail Sales Data Pipeline</div>
+          <div class="proj-desc">End-to-end pipeline using Medallion Architecture (Bronze → Silver → Gold) on Azure. Ingested CSV data into Blob Storage, transformed with PySpark on Databricks, loaded into Azure SQL, and built a Power BI dashboard.</div>
+          <div class="proj-tags">
+            <span class="tag t-blue">Azure Databricks</span><span class="tag t-blue">PySpark</span>
+            <span class="tag t-blue">Delta Lake</span><span class="tag t-green">Azure SQL</span>
+            <span class="tag t-purple">Power BI</span>
+          </div>
+        </div>
+        <div class="proj-footer">
+          <span class="proj-link">🔗 Data Engineering Pipeline</span>
+          <div class="dots">
+            <div class="dot" style="background:#a855f7"></div>
+            <div class="dot" style="background:#58A6FF"></div>
+            <div class="dot" style="background:#3FB950"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-card reveal">
+        <div class="proj-top-bar" style="background:linear-gradient(90deg,#58A6FF,#3FB950)"></div>
+        <div class="proj-body">
+          <span class="proj-badge pb-azure">☁️ Azure ADF</span>
+          <div class="proj-title">Azure Data Factory ETL Pipeline</div>
+          <div class="proj-desc">Automated ETL pipelines using Azure Data Factory with Linked Services, Copy Activities, and Pipeline Triggers. Integrated GitHub for automated data movement workflows.</div>
+          <div class="proj-tags">
+            <span class="tag t-blue">Azure Data Factory</span>
+            <span class="tag t-green">SQL Server</span>
+            <span class="tag t-red">GitHub</span>
+          </div>
+        </div>
+        <div class="proj-footer">
+          <span class="proj-link">🔗 ETL Pipeline</span>
+          <div class="dots">
+            <div class="dot" style="background:#58A6FF"></div>
+            <div class="dot" style="background:#E3B341"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="proj-card reveal">
+        <div class="proj-top-bar" style="background:linear-gradient(90deg,#c084fc,#a855f7)"></div>
+        <div class="proj-body">
+          <div class="proj-title">Attendance Management System</div>
+          <div class="proj-desc">Employee punch-in/punch-out tracking with role-based access control, date-wise reporting, and optimised SQL queries for report generation.</div>
+          <div class="proj-tags">
+            <span class="tag t-purple">ASP.NET</span>
+            <span class="tag t-purple">C#</span>
+            <span class="tag t-green">SQL Server</span>
+          </div>
+        </div>
+        <div class="proj-footer"><span class="proj-link">🔗 Web App</span></div>
+      </div>
+
+      <div class="proj-card reveal">
+        <div class="proj-top-bar" style="background:linear-gradient(90deg,#a855f7,#E3B341)"></div>
+        <div class="proj-body">
+          <div class="proj-title">Medicine Portal</div>
+          <div class="proj-desc">Medicine inventory management with CRUD operations, responsive Bootstrap UI, server-side validation, and secure database operations.</div>
+          <div class="proj-tags">
+            <span class="tag t-purple">ASP.NET</span>
+            <span class="tag t-purple">C#</span>
+            <span class="tag t-green">SQL Server</span>
+            <span class="tag t-yellow">Bootstrap</span>
+          </div>
+        </div>
+        <div class="proj-footer"><span class="proj-link">🔗 Web App</span></div>
+      </div>
+
+      <div class="proj-card reveal">
+        <div class="proj-top-bar" style="background:linear-gradient(90deg,#3FB950,#58A6FF)"></div>
+        <div class="proj-body">
+          <div class="proj-title">File Sharing Portal</div>
+          <div class="proj-desc">Centralised document upload and sharing with department-wise access control, file metadata tracking, and Git/GitHub version control.</div>
+          <div class="proj-tags">
+            <span class="tag t-purple">ASP.NET</span>
+            <span class="tag t-purple">C#</span>
+            <span class="tag t-green">SQL Server</span>
+            <span class="tag t-red">GitHub</span>
+          </div>
+        </div>
+        <div class="proj-footer"><span class="proj-link">🔗 Web App</span></div>
+      </div>
+
+      <div class="proj-card reveal">
+        <div class="proj-top-bar" style="background:linear-gradient(90deg,#fca5a5,#c084fc)"></div>
+        <div class="proj-body">
+          <div class="proj-title">Employee Management System</div>
+          <div class="proj-desc">Employee registration and profile management with dynamic child-detail generation, SQL Server integration, and structured responsive forms.</div>
+          <div class="proj-tags">
+            <span class="tag t-purple">ASP.NET Web Forms</span>
+            <span class="tag t-purple">C#</span>
+            <span class="tag t-green">SQL Server</span>
+          </div>
+        </div>
+        <div class="proj-footer"><span class="proj-link">🔗 Web App</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ EXPERIENCE ══ -->
+<section id="experience" class="exp-bg">
+  <div class="section-inner">
+    <div class="sec-label">04 — Experience</div>
+    <h2 class="sec-title reveal">Work Experience</h2>
+    <div class="timeline">
+      <div class="tl-item reveal">
+        <div class="tl-date">Feb 2025 – Present</div>
+        <div class="tl-title">Software Developer</div>
+        <div class="tl-company">L&T — Visakhapatnam</div>
+        <ul class="tl-bullets">
+          <li>Developed and integrated RESTful APIs using ASP.NET enabling seamless communication between enterprise systems.</li>
+          <li>Optimised SQL queries and database performance, improving application efficiency by 30%.</li>
+          <li>Built scalable backend modules for authentication and data processing.</li>
+          <li>Worked in Agile environment with version control using Git and GitHub.</li>
+        </ul>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-date">2024</div>
+        <div class="tl-title">AI in Python Intern</div>
+        <div class="tl-company">Technofly Solutions — 2 Months</div>
+        <ul class="tl-bullets">
+          <li>Gained hands-on experience with AI and Python programming.</li>
+          <li>Worked on AI-based Python projects and data processing tasks.</li>
+        </ul>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-date">2023</div>
+        <div class="tl-title">Full Stack Python Development</div>
+        <div class="tl-company">Refinement Solutions — 5 Months</div>
+        <ul class="tl-bullets">
+          <li>Completed intensive Full Stack Python Development programme.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CERTIFICATIONS ══ -->
+<section id="certifications">
+  <div class="section-inner">
+    <div class="sec-label">05 — Certifications</div>
+    <h2 class="sec-title reveal">Certifications</h2>
+    <div class="cert-grid">
+      <div class="cert-card reveal"><div class="cert-icon">🐍</div><div><div class="cert-name">Full Stack Python Development</div><div class="cert-issuer">Refinement Solutions • 5 Months</div><span class="cert-badge cb-done">Completed</span></div></div>
+      <div class="cert-card reveal"><div class="cert-icon">🤖</div><div><div class="cert-name">AI in Python Internship</div><div class="cert-issuer">Technofly Solutions • 2 Months</div><span class="cert-badge cb-done">Completed</span></div></div>
+      <div class="cert-card reveal"><div class="cert-icon">💻</div><div><div class="cert-name">ASP.NET & C# Development</div><div class="cert-issuer">Professional Training</div><span class="cert-badge cb-done">Completed</span></div></div>
+      <div class="cert-card reveal"><div class="cert-icon">☁️</div><div><div class="cert-name">Microsoft Azure Fundamentals</div><div class="cert-issuer">Microsoft Learning Path</div><span class="cert-badge cb-prog">In Progress</span></div></div>
+      <div class="cert-card reveal"><div class="cert-icon">🔧</div><div><div class="cert-name">Azure Data Factory Modules</div><div class="cert-issuer">Microsoft Learn</div><span class="cert-badge cb-prog">In Progress</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CONTACT ══ -->
+<section id="contact" class="about-bg">
+  <div class="section-inner">
+    <div class="sec-label">06 — Contact</div>
+    <h2 class="sec-title reveal">Get In Touch</h2>
+    <div class="contact-grid">
+      <div class="contact-links">
+        <a href="mailto:gomathi0349@gmail.com" class="contact-link reveal"><span class="cl-icon">📧</span><div><span class="cl-label">Email</span><div class="cl-val">gomathi0349@gmail.com</div></div></a>
+        <a href="tel:+919345177872" class="contact-link reveal"><span class="cl-icon">📱</span><div><span class="cl-label">Phone</span><div class="cl-val">+91 9345177872</div></div></a>
+        <a href="https://www.linkedin.com/in/gomathi02" target="_blank" class="contact-link reveal"><span class="cl-icon">💼</span><div><span class="cl-label">LinkedIn</span><div class="cl-val">linkedin.com/in/gomathi02</div></div></a>
+        <a href="https://leetcode.com/u/GomathiDhanushkodi/" target="_blank" class="contact-link reveal"><span class="cl-icon">⌨️</span><div><span class="cl-label">LeetCode</span><div class="cl-val">GomathiDhanushkodi</div></div></a>
+        <div class="contact-link reveal"><span class="cl-icon">📍</span><div><span class="cl-label">Location</span><div class="cl-val">Sivakasi, Tamil Nadu, India</div></div></div>
+      </div>
+      <div class="contact-card reveal">
+        <p>Actively looking for opportunities in <strong style="color:#fff">Software Development</strong> and <strong style="color:#fff">Azure Data Engineering</strong>. Whether you have a full-time role or just want to connect — feel free to reach out!</p>
+        <p>Open to ASP.NET backend, data pipeline engineering, Azure cloud, or full-stack roles.</p>
+        <div class="open-badge"><div class="open-dot"></div> Open to opportunities</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &lt;gomathi_portfolio /&gt; &nbsp;•&nbsp; Built with ❤️ &nbsp;•&nbsp; 2025
+</footer>
+
+<!-- Three.js CDN -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<!-- Main JS -->
+<script src="js/main.js"></script>
+
+</body>
+</html>
